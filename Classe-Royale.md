@@ -1,6 +1,6 @@
 Le projet **Classe Royale** fonctionne déjà depuis plusieurs années dans ma classe de CP, mais je souhaite le reprendre à zéro au niveau codage, afin d'en faire une application plus professionnelle, et utilisable par d'autres collègues.
 
-<div align="center"><img src="http://www.ecolelaprovidence.fr/cr/img/cr_logo_300.png"></div>
+<div align="right"><img src="http://www.ecolelaprovidence.fr/cr/img/cr_logo_300.png"></div>
 
 Le principe : 
 * les élèves gagnent des cartes d'apprentissage qui peuvent augmenter en niveau ;
